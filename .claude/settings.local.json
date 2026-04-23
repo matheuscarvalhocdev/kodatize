@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "PowerShell(Get-Command py -ErrorAction SilentlyContinue)",
+      "PowerShell(py --version 2>&1)",
+      "WebFetch(domain:matheuscarvalhoc.github.io)"
+    ]
+  }
+}

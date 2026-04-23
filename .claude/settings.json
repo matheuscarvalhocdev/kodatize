@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "nextlevelbuilder": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ui-ux-pro-max-skill@nextlevelbuilder": true
+  }
+}
